@@ -397,7 +397,7 @@ const Component = forwardRef<AxureHandle, AxureProps>(function EcommerceDashboar
               <Card bordered={false} bodyStyle={{ padding: '20px 24px' }}>
                 <Statistic
                   title="访问用户"
-                  value={8888}
+                  value={1000}
                   valueStyle={{ color: '#1e293b', fontSize: 24, fontWeight: 'bold' }}
                   prefix={<UserOutlined style={{ fontSize: 18, color: '#3b82f6', marginRight: 8 }} />}
                 />

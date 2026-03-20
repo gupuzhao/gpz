@@ -106,7 +106,7 @@ const DATA_LIST: DataDesc[] = [
       { name: 'id', desc: '差异项ID' },
       { name: 'tableName', desc: '表名' },
       { name: 'fieldName', desc: '字段名' },
-      { name: 'diffType', desc: '差异类型' },
+      { name: 'diffType', desc: '差异类型↑' },
       { name: 'logicalValue', desc: '逻辑库值集' },
       { name: 'physicalValue', desc: '物理库值集' },
       { name: 'processStatus', desc: '处理情况' },
@@ -156,7 +156,7 @@ const Component = forwardRef<AxureHandle, AxureProps>(function Component(innerPr
   const [showDiffTypeDropdown, setShowDiffTypeDropdown] = useState<boolean>(false);
   const [diffTypeSearch, setDiffTypeSearch] = useState<string>('');
   
-  // 差异类型选项
+  // 差异类型↑选项
   const diffTypeOptions = [
     '无差异',
     '字段缺失',
@@ -168,7 +168,7 @@ const Component = forwardRef<AxureHandle, AxureProps>(function Component(innerPr
     '主键属性不一致'
   ];
   
-  // 过滤差异类型选项
+  // 过滤差异类型↑选项
   const filteredDiffTypeOptions = diffTypeOptions.filter(option => 
     option.toLowerCase().includes(diffTypeSearch.toLowerCase())
   );
@@ -598,7 +598,7 @@ const Component = forwardRef<AxureHandle, AxureProps>(function Component(innerPr
               />
             </div>
             <div className="filter-item">
-              <label>差异类型：</label>
+              <label>差异类型↑：</label>
               <div className="multi-select-container">
                 <div className="multi-select">
                   <div className="multi-select-value" onClick={() => setShowDiffTypeDropdown(!showDiffTypeDropdown)}>
@@ -613,7 +613,7 @@ const Component = forwardRef<AxureHandle, AxureProps>(function Component(innerPr
                         <input 
                           type="text" 
                           className="form-control" 
-                          placeholder="搜索差异类型" 
+                          placeholder="搜索差异类型↑" 
                           value={diffTypeSearch} 
                           onChange={(e) => setDiffTypeSearch(e.target.value)}
                         />
@@ -689,7 +689,7 @@ const Component = forwardRef<AxureHandle, AxureProps>(function Component(innerPr
                     )}
                   </th>
                   <th className="sortable" onClick={() => handleSort('diffType')}>
-                    差异类型
+                    差异类型↑
                     {sortField === 'diffType' && (
                       <span className="sort-indicator">
                         {sortDirection === 'asc' ? '↑' : '↓'}
